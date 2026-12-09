@@ -27,3 +27,7 @@ Open the local URL shown by Vite.
 ## Stack
 
 React and JavaScript (JSX), Vite, and CSS.
+
+## Live Demo
+
+[Open the live demo](https://ramakhaldoun.github.io/bank-app/)
